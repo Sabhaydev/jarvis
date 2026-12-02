@@ -1,0 +1,9 @@
+# secrets
+.env
+contacts.json
+
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/

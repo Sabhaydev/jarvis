@@ -6,3 +6,5 @@ psutil
 pyautogui
 pyperclip
 pillow
+pygetwindow
+uiautomation
